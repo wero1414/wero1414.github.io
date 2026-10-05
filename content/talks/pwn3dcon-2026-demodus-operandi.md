@@ -7,7 +7,7 @@ location: 'Guatemala City'
 role: 'speaker'
 with: []
 lang: 'es'
-video: ''
+video: 'https://www.youtube.com/watch?v=h2-r6n4Wj-g'
 slides: 'https://electroniccats.github.io/RFSAM/'
 source: 'https://pwnedcon.com/'
 confidence: 'high'
