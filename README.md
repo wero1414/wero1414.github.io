@@ -1,7 +1,7 @@
 # wero1414.github.io
 
 Personal site: posts, projects and notes. Built with Hugo 0.166.0 and deployed
-to https://wero1414.github.io/ by GitHub Actions on every push to `main`.
+to https://wero1414.com/ by GitHub Actions on every push to `main`.
 
 ## Write
 
