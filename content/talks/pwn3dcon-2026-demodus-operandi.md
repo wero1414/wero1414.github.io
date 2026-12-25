@@ -7,6 +7,7 @@ location: 'Guatemala City'
 role: 'speaker'
 with: []
 lang: 'es'
+cover: '/covers/pwn3dcon-2026-demodus-operandi.jpg'
 video: 'https://www.youtube.com/watch?v=h2-r6n4Wj-g'
 slides: 'https://electroniccats.github.io/RFSAM/'
 source: 'https://pwnedcon.com/'
