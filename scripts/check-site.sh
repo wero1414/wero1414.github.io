@@ -67,6 +67,11 @@ has index.html 'data-section="?oss'
 has index.html 'data-section="?projects'
 has index.html 'data-section="?posts'
 need images/portrait.svg
+need favicon.svg
+need favicon.ico
+need apple-touch-icon.png
+has index.html 'href="?/favicon.svg'
+has posts/hello-world/index.html 'href="?/favicon.ico'
 has index.html 'class="?portrait"? [^>]*src="?/images/portrait.svg'
 has index.html 'class="?cover"?[^>]*src="?/posts/hello-world/publish-flow.svg'
 has talks/index.html 'class="?cover"?[^>]*src="?/covers/supercon-2024-cats-turned-plumbers.jpg'
