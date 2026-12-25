@@ -8,6 +8,7 @@ location: 'Amsterdam'
 role: 'guest'
 with: ['Paulino Calderon']
 lang: 'en'
+cover: '/covers/ismg-2026-hardwear-io-interview.jpg'
 video: ''
 slides: ''
 source: 'https://www.bankinfosecurity.com/how-to-bolster-iot-security-build-affordable-testing-tools-a-33654'
