@@ -78,7 +78,7 @@ has talks/index.html 'class="?year"?>2024'
 has talks/index.html 'href="?https://ekoparty.org/trainings2024-bombercat'
 has talks/index.html 'blackhat|Black Hat'
 has oss/index.html 'href="?https://github.com/adafruit/TinyLoRa/pull/15'
-has index.xml 'https://wero1414.github.io/posts/hello-world/'
+has index.xml 'https://wero1414.com/posts/hello-world/'
 lacks index.xml '<link/>|<guid/>|0001'
 lacks index.xml 'projects/this-site|/about/'
 absent projects/index.xml

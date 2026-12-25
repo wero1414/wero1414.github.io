@@ -1,7 +1,14 @@
 # wero1414.github.io
 
-Personal site: posts, projects and notes. Built with Hugo 0.166.0 and deployed
-to https://wero1414.com/ by GitHub Actions on every push to `main`.
+Personal site: posts, projects and notes. Built with Hugo 0.170.1 and deployed
+to https://wero1414.com/ (Firebase Hosting, project `wero1414`) by GitHub Actions
+on every push to `main`.
+
+Manual deploy, if GitHub Actions is unavailable:
+
+```sh
+./scripts/check-site.sh && npx firebase-tools deploy --only hosting
+```
 
 ## Write
 

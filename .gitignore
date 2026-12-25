@@ -1,6 +1,8 @@
 public/
 resources/_gen/
 .hugo_build.lock
+.firebase/
+firebase-debug.log
 .superpowers/
 .research/
 Eduardo-Contreras.png
